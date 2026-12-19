@@ -1,16 +1,27 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**vprav-dev/vprav-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Vladislav Pravdukhin 👨‍💻
 
-Here are some ideas to get you started:
+**Backend Developer (Go)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Разрабатываю надёжные бэкенд-сервисы на Go, работаю с реляционными базами данных и распределёнными системами.
+
+<!-- Кнопки связи -->
+[![Telegram](https://shields.io)](https://t.me)
+[![Email](https://shields.io)](mailto:твой_email@gmail.com)
+[![LeetCode](https://shields.io)](https://leetcode.com)
+
+---
+
+### Технологии и инструменты
+
+![Go](https://shields.io)
+![PostgreSQL](https://shields.io)
+![Redis](https://shields.io)
+![Docker](https://shields.io)
+![gRPC](https://shields.io)
+![Kafka](https://shields.io)
+![Git](https://shields.io)
+![Linux](https://shields.io)
+
+</div>
